@@ -11,8 +11,8 @@
   "game_update_date": "2026-12-18",
   "game_update_image_url": "",
   "game_download_url": "https://github.com/nongchedeknalak/Launcher/releases/download/1.0.0/HSHO.zip",
-  "background_url": "",
-  "logo_url": "",
+  "background_url": "https://raw.githubusercontent.com/nongchedeknalak/Launcher/refs/heads/main/background.jpg",
+  "logo_url": "https://raw.githubusercontent.com/nongchedeknalak/Launcher/refs/heads/main/HSH-NIGHTMARE.png",
   "splash_bmp_url": "",
   "server_status": "online",
   "allowed_steam_ids": [
