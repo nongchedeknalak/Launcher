@@ -1,8 +1,8 @@
 {
-  "game_latest_version": "1.2.0",
+  "game_latest_version": "1.0.0",
   "game_update_title": {
-    "th": "ข่าวสาร",
-    "en": "Game Update"
+    "th": "เซิฟเวอร์เปิดแล้วว",
+    "en": "📢  Server Is Open Now"
   },
   "game_update_message": {
   "th": "เซิฟเวอร์เปิดแล้วว",
@@ -10,7 +10,7 @@
   },
   "game_update_date": "2026-12-18",
   "game_update_image_url": "",
-  "game_download_url": "",
+  "game_download_url": "https://github.com/nongchedeknalak/Launcher/releases/download/1.0.0/HSHO.zip",
   "background_url": "",
   "logo_url": "",
   "splash_bmp_url": "",
